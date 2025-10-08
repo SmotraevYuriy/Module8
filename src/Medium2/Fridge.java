@@ -1,8 +1,8 @@
 package Medium2;
 
 public class Fridge {
-    int fridgeVolumeFill;
-    int fridgeVolumeAll;
+    private int fridgeVolumeFill;
+    private int fridgeVolumeAll;
 
     public Fridge(int fridgeVolumeAll) {
         this.fridgeVolumeAll = fridgeVolumeAll;

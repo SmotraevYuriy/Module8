@@ -1,11 +1,11 @@
 package Hard1;
 
 public class Automobile {
-    String name;
-    String model;
-    int dateOfProduction;
-    int price;
-    String type;
+    private String name;
+    private String model;
+    private int dateOfProduction;
+    private int price;
+    private String type;
 
     public Automobile(String name, int dateOfProduction, int price, String type, String model) {
         this.name = name;

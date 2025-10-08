@@ -1,8 +1,8 @@
 package Medium2;
 
 public class Product {
-    String name;
-    int volumeProduct;
+    private String name;
+    private int volumeProduct;
 
     public Product(String name, int volumeProduct) {
         this.name = name;

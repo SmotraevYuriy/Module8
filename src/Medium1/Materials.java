@@ -1,9 +1,9 @@
 package Medium1;
 
 public class Materials {
-    String name;
-    String author;
-    String type;
+    private String name;
+    private String author;
+    private String type;
 
     public Materials(String name, String author, String type) {
         this.name = name;

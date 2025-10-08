@@ -1,8 +1,8 @@
 package Medium3;
 
 public abstract class Exercises {
-    String name;
-    int caloriesPerMinute;
+    private String name;
+    public int caloriesPerMinute;
 
     public Exercises(String name) {
         this.name = name;
